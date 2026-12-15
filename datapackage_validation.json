@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.113,
+  "time": 0.123,
   "errors": [],
   "tasks": [
     {
@@ -82,7 +82,7 @@
           "rows": 695
         }
       },
-      "time": 0.056,
+      "time": 0.063,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -20605,7 +20605,7 @@
           "rows": 0
         }
       },
-      "time": 0.038,
+      "time": 0.039,
       "scope": [
         "hash-count-error",
         "byte-count-error",
